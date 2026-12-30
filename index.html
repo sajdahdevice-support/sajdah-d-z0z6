@@ -9,7 +9,7 @@
 <style>
 :root{--teal:#34d399;--gold:#f5c26b;--text:#f4f7fb;--muted:#7d8ba5;--surf:#121c30;--border:#22304a}
 *{box-sizing:border-box}
-body{margin:0;background:linear-gradient(#0a0f1c,#122036) fixed;color:var(--text);font:16px/1.85 system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif}
+body{margin:0;background:linear-gradient(#0a0f1c,#122036) fixed;color:var(--text);font:16px/1.95 system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif}
 main{max-width:720px;margin:0 auto;padding:20px 20px 60px}
 .lang{direction:ltr;display:flex;gap:8px;justify-content:center;margin:0 0 8px;flex-wrap:wrap}
 .lang button{background:var(--surf);color:var(--text);border:1px solid var(--border);border-radius:20px;padding:8px 16px;font:600 14px system-ui,sans-serif;cursor:pointer;min-height:40px}
@@ -40,7 +40,7 @@ html[dir=rtl] h1{letter-spacing:.28em}
 <p class="sub" data-i="sub">RAKAAT COUNTER · TASBIH</p>
 <p class="intro" data-i="intro">Android app that counts prayer rakaats with a USB sensor, plus a digital tasbih. No internet, no ads, no tracking.</p>
 <a class="btn" href="Sajdah.apk" download="Sajdah.apk"><span data-i="dl">Download</span> · Sajdah.apk</a>
-<p class="meta"><span data-i="ver">Version 1.8 · Android 8.0+ · 0.7 MB</span><br><span class="lt">SHA-256: c134f2640ebc20a78654f2285dfc824b6a4f7f1ad905c2fdf314a44941fb667e</span></p>
+<p class="meta"><span data-i="ver">Version 1.9 · Android 8.0+ · 0.7 MB</span><br><span class="lt">SHA-256: c4ac3166d6ebfffc4fc7e7f809b666ba3e05cc348e32678009556c8546dc756a</span></p>
 
 <section>
 <h2 data-i="h_inst">INSTALLATION</h2>
@@ -78,19 +78,19 @@ html[dir=rtl] h1{letter-spacing:.28em}
 </main>
 <script>
 var D={
-en:{t:"Sajdah Rakaat Counter",sub:"RAKAAT COUNTER · TASBIH",intro:"Android app that counts prayer rakaats with a USB sensor, plus a digital tasbih. No internet, no ads, no tracking.",dl:"Download",ver:"Version 1.8 · Android 8.0+ · 0.7 MB",h_inst:"INSTALLATION",
+en:{t:"Sajdah Rakaat Counter",sub:"RAKAAT COUNTER · TASBIH",intro:"Android app that counts prayer rakaats with a USB sensor, plus a digital tasbih. No internet, no ads, no tracking.",dl:"Download",ver:"Version 1.9 · Android 8.0+ · 0.7 MB",h_inst:"INSTALLATION",
 i1:"Open this page on your Android phone and tap the download button.",i2:"When the download finishes, open the file <b>Sajdah.apk</b>.",i3:"If the phone asks, allow installing from this source (Settings → \"Install unknown apps\"), then tap Install.",i4:"To count rakaats, plug the Sajdah USB sensor into the phone and approve the USB permission. The tasbih works without the sensor.",
 h_feat:"FEATURES",f1:"<b>Rakaat counter</b>: detects each sajdah; a rakaat is two sajdahs, regardless of speed. START and a 10-second countdown to set up. Count from 0 or 1.",f2:"<b>Tasbih</b>: big button on the left or right, goal 33 / 66 / 99 / ∞, every 33rd highlighted, optional vibration.",f3:"English, Bosnian, German and Arabic; the screen stays on and your brightness setting is left alone.",
 h_fb:"FEEDBACK",fb:"Suggestions, bugs, questions:",fb2:"Please include your phone model and Android version.",h_priv:"PRIVACY",priv:"The app (Sajdah Rakaat Counter) has no internet access and collects no data.",privl:"Privacy policy",note:"Signed with our own key. The app does not update itself after installation; download new versions from this page."},
-bs:{t:"Sajdah — brojač rekata",sub:"BROJAČ REKATA · TESPIH",intro:"Android aplikacija za brojanje rekata uz USB senzor i za zikr na digitalnom tespihu. Bez interneta, bez reklama, bez praćenja.",dl:"Preuzmi",ver:"Verzija 1.8 · Android 8.0+ · 0,7 MB",h_inst:"INSTALACIJA",
+bs:{t:"Sajdah — brojač rekata",sub:"BROJAČ REKATA · TESPIH",intro:"Android aplikacija za brojanje rekata uz USB senzor i za zikr na digitalnom tespihu. Bez interneta, bez reklama, bez praćenja.",dl:"Preuzmi",ver:"Verzija 1.9 · Android 8.0+ · 0,7 MB",h_inst:"INSTALACIJA",
 i1:"Otvori ovu stranicu na Android telefonu i dodirni dugme za preuzimanje.",i2:"Kad preuzimanje završi, otvori fajl <b>Sajdah.apk</b>.",i3:"Ako telefon pita, dozvoli instalaciju iz ovog izvora (Postavke → \"Instaliraj nepoznate aplikacije\"), pa dodirni Instaliraj.",i4:"Za brojač rekata priključi Sajdah USB senzor na telefon i odobri USB dozvolu. Tespih radi i bez senzora.",
 h_feat:"ŠTA IMA",f1:"<b>Brojač rekata</b>: prepoznaje sedžde, a rekat su dvije sedžde, bez obzira na brzinu. START i 10 sekundi za namještanje. Brojanje od 0 ili 1.",f2:"<b>Tespih</b>: veliko dugme lijevo ili desno, cilj 33 / 66 / 99 / ∞, naglasak na svakoj 33., opcionalna vibracija.",f3:"Bosanski, engleski, njemački i arapski; ekran ostaje upaljen, a tvoja postavka svjetline se ne mijenja.",
 h_fb:"POVRATNE INFORMACIJE",fb:"Prijedlozi, greške, pitanja:",fb2:"Napiši model telefona i verziju Androida.",h_priv:"PRIVATNOST",priv:"Aplikacija (Sajdah Rakaat Counter) nema pristup internetu i ne prikuplja nikakve podatke.",privl:"Politika privatnosti",note:"Potpisano vlastitim ključem. Poslije instalacije aplikacija se ne ažurira sama; novu verziju preuzmi s ove stranice."},
-de:{t:"Sajdah — Rakat-Zähler",sub:"RAKAT-ZÄHLER · TASBIH",intro:"Android-App, die Gebets-Rakat mit einem USB-Sensor zählt, plus digitaler Tasbih. Ohne Internet, ohne Werbung, ohne Tracking.",dl:"Herunterladen",ver:"Version 1.8 · Android 8.0+ · 0,7 MB",h_inst:"INSTALLATION",
+de:{t:"Sajdah — Rakat-Zähler",sub:"RAKAT-ZÄHLER · TASBIH",intro:"Android-App, die Gebets-Rakat mit einem USB-Sensor zählt, plus digitaler Tasbih. Ohne Internet, ohne Werbung, ohne Tracking.",dl:"Herunterladen",ver:"Version 1.9 · Android 8.0+ · 0,7 MB",h_inst:"INSTALLATION",
 i1:"Öffne diese Seite auf deinem Android-Handy und tippe auf den Download-Button.",i2:"Wenn der Download fertig ist, öffne die Datei <b>Sajdah.apk</b>.",i3:"Falls das Handy fragt, erlaube die Installation aus dieser Quelle (Einstellungen → „Unbekannte Apps installieren“) und tippe auf Installieren.",i4:"Zum Zählen der Rakat den Sajdah-USB-Sensor ans Handy stecken und die USB-Berechtigung erteilen. Der Tasbih funktioniert auch ohne Sensor.",
 h_feat:"FUNKTIONEN",f1:"<b>Rakat-Zähler</b>: erkennt jede Sadschda; eine Rakat besteht aus zwei Sadschdas, unabhängig vom Tempo. START und 10 Sekunden zum Einrichten. Zählen ab 0 oder 1.",f2:"<b>Tasbih</b>: große Taste links oder rechts, Ziel 33 / 66 / 99 / ∞, jede 33. hervorgehoben, optionale Vibration.",f3:"Englisch, Bosnisch, Deutsch und Arabisch; der Bildschirm bleibt an, deine Helligkeitseinstellung bleibt unverändert.",
 h_fb:"FEEDBACK",fb:"Vorschläge, Fehler, Fragen:",fb2:"Bitte gib dein Handymodell und die Android-Version an.",h_priv:"DATENSCHUTZ",priv:"Die App (Sajdah Rakaat Counter) hat keinen Internetzugriff und erhebt keine Daten.",privl:"Datenschutzerklärung",note:"Mit eigenem Schlüssel signiert. Die App aktualisiert sich nach der Installation nicht selbst; neue Versionen lädst du von dieser Seite."},
-ar:{t:"سجدة — عدّاد الركعات",sub:"عدّاد الركعات · المسبحة",intro:"تطبيق أندرويد يعدّ ركعات الصلاة بحسّاس USB، مع مسبحة رقمية. بدون إنترنت وبدون إعلانات وبدون تتبّع.",dl:"تحميل",ver:"الإصدار 1.8 · أندرويد 8.0+ · 0.7 ميغابايت",h_inst:"التثبيت",
+ar:{t:"سجدة — عدّاد الركعات",sub:"عدّاد الركعات · المسبحة",intro:"تطبيق أندرويد يعدّ ركعات الصلاة بحسّاس USB، مع مسبحة رقمية. بدون إنترنت وبدون إعلانات وبدون تتبّع.",dl:"تحميل",ver:"الإصدار 1.9 · أندرويد 8.0+ · 0.7 ميغابايت",h_inst:"التثبيت",
 i1:"افتح هذه الصفحة على هاتف أندرويد واضغط زر التحميل.",i2:"عند انتهاء التحميل، افتح الملف <b>Sajdah.apk</b>.",i3:"إذا سأل الهاتف، اسمح بالتثبيت من هذا المصدر (الإعدادات ← «تثبيت التطبيقات غير المعروفة») ثم اضغط تثبيت.",i4:"لعدّ الركعات، صل حسّاس USB الخاص بسجدة بالهاتف ووافق على إذن USB. تعمل المسبحة بدون الحسّاس.",
 h_feat:"المزايا",f1:"<b>عدّاد الركعات</b>: يتعرّف على كل سجدة؛ الركعة سجدتان مهما كانت السرعة. زر START وعدّ تنازلي 10 ثوانٍ للتجهيز. العدّ من 0 أو 1.",f2:"<b>المسبحة</b>: زر كبير يمينًا أو يسارًا، الهدف 33 / 66 / 99 / ∞، تمييز كل 33، واهتزاز اختياري.",f3:"الإنجليزية والبوسنية والألمانية والعربية؛ تبقى الشاشة مضاءة ولا يتغيّر إعداد السطوع لديك.",
 h_fb:"الملاحظات",fb:"اقتراحات، أخطاء، أسئلة:",fb2:"يرجى ذكر طراز هاتفك وإصدار أندرويد.",h_priv:"الخصوصية",priv:"التطبيق (Sajdah Rakaat Counter) لا يستخدم الإنترنت ولا يجمع أي بيانات.",privl:"سياسة الخصوصية",note:"موقّع بمفتاحنا الخاص. لا يحدّث التطبيق نفسه بعد التثبيت؛ نزّل الإصدارات الجديدة من هذه الصفحة."}
